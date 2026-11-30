@@ -1,9 +1,9 @@
 {
- "generation": 1,
+ "generation": 2,
  "params": {
   "value": 0.097,
   "margin": 0.058,
   "bluff": 0.05,
-  "respect": 0.2
+  "respect": 0.086
  }
 }
